@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__8ae82510e172577922f0101152a25530: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__SDBSsgP failed: No reward file found at jobs/2026-07-08__11-12-14/log-report__SDBSsgP/verifier/reward.txt or jobs/2026-07-08__11-12-14/log-report__SDBSsgP/verifier/reward.json
